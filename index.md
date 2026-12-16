@@ -195,7 +195,7 @@ The Article is mainly a critique. It defends the current human-inventor regime a
 ```bibtex
 @misc{williams2022aiinventorship,
   author       = {Williams, James Bryan},
-  title        = {{AI} and Inventorship: An Engineering Perspective on the Current Debate},
+  title        = {AI and Inventorship: An Engineering Perspective on the Current Debate},
   year         = {2022},
   month        = mar,
   day          = {23},
